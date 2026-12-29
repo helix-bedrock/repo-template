@@ -1,11 +1,18 @@
-<!-- TEMPLATE: replace everything in <angle brackets>, then delete this line. Keep this page under about 150 words; longer text goes in docs/README.md. -->
+<!-- TEMPLATE: replace everything in <angle brackets>, then delete this line. The header files in .github/ show the repo's name: ask for a pair with the new name. Keep this page under about 150 words; longer text goes in docs/README.md. -->
 
-# <repo-name>
+<div align="center">
 
-**<One sentence: what this is and who it's for.>**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/header-dark.svg">
+  <img src=".github/header-light.svg" alt="Helix" height="140">
+</picture>
+
+<One sentence: what this is and who it's for.>
 
 [![License](https://img.shields.io/badge/license-noncommercial-orange)](LICENSE)
 [![Discord](https://img.shields.io/discord/1568071670097518763?label=discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/Fbmc69Gqr7)
+
+</div>
 
 <One or two sentences more.> Part of [Helix](https://github.com/helix-bedrock/helix).
 
